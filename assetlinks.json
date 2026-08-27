@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.cool_tanuki_1e2f7d.twa",
+        "sha256_cert_fingerprints": ["09:92:A7:92:C3:D4:11:20:C1:50:70:E8:60:98:F7:39:E3:F3:FB:F5:99:28:6E:DF:E2:82:E9:72:4B:AB:7C:74"]
+      }
+    }]
